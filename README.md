@@ -98,7 +98,7 @@ Renders de Herbert feitos a partir do modelo 3D do personagem (`img/`, 960×540)
 
 | | |
 |---|---|
-| **Nome** | Herbert the Habbit (na logo: *Herbert, the rabbit*) |
+| **Nome** | Herbert the Rabbit (na logo: *Herbert, the rabbit*) |
 | **Ano** | 2014 (arquivos de outubro e novembro de 2014) |
 | **Contexto** | Trabalho final de ano do ensino médio — ETEC Costa Manso, São Paulo/SP |
 | **Autores** | Victor Andeloci e Victor Bonadio |
@@ -451,7 +451,7 @@ Todos os FBX são binários exportados do **Blender 2.71**:
 
 ### Curiosidades
 
-- **"Habbit" vs. "rabbit":** o título usado no projeto/repositório é *Herbert the Habbit*, mas a logo desenhada à mão diz **"Herbert, the rabbit"**.
+- **"Rabbit" vs. "rabbit":** o título usado no projeto/repositório é *Herbert the Rabbit*, mas a logo desenhada à mão diz **"Herbert, the rabbit"**.
 - **772 bananeiras** instanciadas na mesma cena — o cenário de fundo é formado por centenas de cópias do mesmo prefab `BananaPlant.prefab`, cada uma com `Animator`/`Animation`, o que deixava a cena bem pesada para 2014.
 - **Menu e HUD 100% "3D":** sem Canvas/uGUI, com botões feitos de cubos, `BoxCollider` e raycast.
 - **Textos em TextMesh:** o contador de cenouras é um `TextMesh` "00" (fonte padrão embutida do Unity, tamanho 23, preto) filho da câmera do HUD.

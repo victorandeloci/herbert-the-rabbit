@@ -1,4 +1,4 @@
-# Herbert the Habbit
+# Herbert the Rabbit
 
 > Jogo de plataforma 2.5D feito em **2014** como trabalho final de ano do ensino médio na **ETEC Costa Manso** (São Paulo/SP), por **Victor Andeloci** e **Victor Bonadio**.
 

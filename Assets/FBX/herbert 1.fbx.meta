@@ -1,0 +1,406 @@
+fileFormatVersion: 2
+guid: 79f585b8d8c190741a0ca77a7e51c164
+ModelImporter:
+  serializedVersion: 16
+  fileIDToRecycleName:
+    100000: Armature
+    100002: Armature|ArmLeft1
+    100004: Armature|ArmLeft2
+    100006: Armature|ArmRight1
+    100008: Armature|ArmRight2
+    100010: Armature|Head
+    100012: Armature|LegLeft1
+    100014: Armature|LegLeft2
+    100016: Armature|LegRight1
+    100018: Armature|LegRight2
+    100020: Armature|Spine
+    100022: Cube.003
+    100024: //RootNode
+    400000: Armature
+    400002: Armature|ArmLeft1
+    400004: Armature|ArmLeft2
+    400006: Armature|ArmRight1
+    400008: Armature|ArmRight2
+    400010: Armature|Head
+    400012: Armature|LegLeft1
+    400014: Armature|LegLeft2
+    400016: Armature|LegRight1
+    400018: Armature|LegRight2
+    400020: Armature|Spine
+    400022: Cube.003
+    400024: //RootNode
+    4300000: Cube.003
+    7400000: Armature|Atack1
+    7400002: Armature|Atack2
+    7400004: Armature|Damage
+    7400006: Armature|Idle.001
+    7400008: Armature|Jump
+    7400010: Armature|Run.001
+    9500000: //RootNode
+    13700000: Cube.003
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    optimizeGameObjects: 0
+    motionNodeName: 
+    animationCompression: 1
+    animationRotationError: .5
+    animationPositionError: .5
+    animationScaleError: .5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Armature|Atack1
+      takeName: Armature|Atack1
+      firstFrame: 0
+      lastFrame: 102
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Armature
+        weight: 1
+      - path: Armature/Armature|Spine
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmLeft1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmLeft1/Armature|ArmLeft2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmRight1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmRight1/Armature|ArmRight2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegLeft1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegLeft1/Armature|LegLeft2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegRight1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegRight1/Armature|LegRight2
+        weight: 1
+      - path: Cube.003
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+    - serializedVersion: 16
+      name: Armature|Atack2
+      takeName: Armature|Atack2
+      firstFrame: 0
+      lastFrame: 103
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Armature
+        weight: 1
+      - path: Armature/Armature|Spine
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmLeft1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmLeft1/Armature|ArmLeft2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmRight1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmRight1/Armature|ArmRight2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegLeft1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegLeft1/Armature|LegLeft2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegRight1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegRight1/Armature|LegRight2
+        weight: 1
+      - path: Cube.003
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+    - serializedVersion: 16
+      name: Armature|Damage
+      takeName: Armature|Damage
+      firstFrame: 0
+      lastFrame: 102
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Armature
+        weight: 1
+      - path: Armature/Armature|Spine
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmLeft1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmLeft1/Armature|ArmLeft2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmRight1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmRight1/Armature|ArmRight2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegLeft1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegLeft1/Armature|LegLeft2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegRight1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegRight1/Armature|LegRight2
+        weight: 1
+      - path: Cube.003
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+    - serializedVersion: 16
+      name: Armature|Idle.001
+      takeName: Armature|Idle.001
+      firstFrame: 0
+      lastFrame: 101
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Armature
+        weight: 1
+      - path: Armature/Armature|Spine
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmLeft1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmLeft1/Armature|ArmLeft2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmRight1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmRight1/Armature|ArmRight2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegLeft1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegLeft1/Armature|LegLeft2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegRight1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegRight1/Armature|LegRight2
+        weight: 1
+      - path: Cube.003
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+    - serializedVersion: 16
+      name: Armature|Jump
+      takeName: Armature|Jump
+      firstFrame: 0
+      lastFrame: 103
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Armature
+        weight: 1
+      - path: Armature/Armature|Spine
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmLeft1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmLeft1/Armature|ArmLeft2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmRight1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmRight1/Armature|ArmRight2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegLeft1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegLeft1/Armature|LegLeft2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegRight1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegRight1/Armature|LegRight2
+        weight: 1
+      - path: Cube.003
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+    - serializedVersion: 16
+      name: Armature|Run.001
+      takeName: Armature|Run.001
+      firstFrame: 0
+      lastFrame: 98
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Armature
+        weight: 1
+      - path: Armature/Armature|Spine
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmLeft1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmLeft1/Armature|ArmLeft2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmRight1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|Head/Armature|ArmRight1/Armature|ArmRight2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegLeft1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegLeft1/Armature|LegLeft2
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegRight1
+        weight: 1
+      - path: Armature/Armature|Spine/Armature|LegRight1/Armature|LegRight2
+        weight: 1
+      - path: Cube.003
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: .00999999978
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+  tangentSpace:
+    normalSmoothAngle: 60
+    splitTangentsAcrossUV: 1
+    normalImportMode: 0
+    tangentImportMode: 1
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    human: []
+    skeleton: []
+    armTwist: .5
+    foreArmTwist: .5
+    upperLegTwist: .5
+    legTwist: .5
+    armStretch: .0500000007
+    legStretch: .0500000007
+    feetSpacing: 0
+    rootMotionBoneName: 
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  additionalBone: 0
+  userData: 
